@@ -1,0 +1,30 @@
+{
+  "name": "mom-test-interview-coach",
+  "version": "0.1.0",
+  "description": "TypeScript CLI & agentic coach to audit customer discovery questions using The Mom Test and simulate tough customer interviews.",
+  "license": "Apache-2.0",
+  "author": "Andrés Valero",
+  "type": "module",
+  "bin": {
+    "momtest": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "examples",
+    "LICENSE",
+    "README.md",
+    "AGENTS.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.130",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
